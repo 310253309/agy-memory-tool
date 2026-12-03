@@ -1,0 +1,12 @@
+{
+  "name": "project-memory",
+  "displayName": "Project Memory",
+  "version": "1.0.0",
+  "description": "Portable project-scoped Markdown memory (.memory/) with daily conversation transcript distillation and cross-session continuity.",
+  "repository": "https://github.com/310253309/agy-memory-tool",
+  "suggestedPrompts": [
+    "初始化本项目的 .memory 长期记忆目录",
+    "总结今天的对话并更新 .memory 每日日志与 MEMORY.md",
+    "检索 .memory 中关于部署与参数的历史记录"
+  ]
+}
